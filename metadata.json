@@ -1,0 +1,8 @@
+{
+  "name": "Remix PortfolioMaker",
+  "description": "Interactive 1-page CV \u0026 Resume Builder with General and Specialized CV modes, ATS and photo templates, live A4 preview, and instant print/PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
